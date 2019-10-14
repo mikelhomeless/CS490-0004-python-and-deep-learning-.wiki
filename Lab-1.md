@@ -7,6 +7,7 @@
 
 Question 4 Screenshots of Code and Output:
 ![Q4 scr1](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/Lab1_question%204%20scr_1.png)
+![Q4 scr2](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/Lab1_question%204%20scr_2.png)
 
 
 ### Question 5
@@ -21,7 +22,7 @@ SVC classifier
 KNN Classifier
 ![](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/screenshots/question_5/Screen%20Shot%202019-10-14%20at%204.45.28%20PM.png)
 ### Question 6
-Question 6 Screenshots of code and output - ![Question 6 screenshot 1](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/Lab1_question%206%20scr_2.png)
+Question 6 Screenshots of code and output - ![Question 6 screenshot 1](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/Lab1_question%206%20scr_1.png)
 ![Question 6 screenshot 2](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/Lab1_question%206%20scr_2.png)
 ![Question 6 screenshot 3](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/Lab1_question%206%20scr_3.png)
 ### Question 7
