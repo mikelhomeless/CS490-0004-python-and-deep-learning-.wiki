@@ -4,8 +4,7 @@
 ### Question 2
 ### Question 3
 ### Question 4
-Question 4 Screenshots of Code and Output - ![Question 4 Screenshot_1](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/Lab1_question%204%20scr_1.png)
-![Question 4 screenshot_2](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/Lab1_question%204%20scr_2.png)
+Question 4 Screenshots of Code and Output - ![Question 4 scr1](module-1/Lab 1/Lab1_question 4 scr_1.png)
 ### Question 5
 Visual analysis of the dataset. This was done for every feature of the dataset
 ![](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/screenshots/question_5/Screen%20Shot%202019-10-14%20at%204.44.21%20PM.png)
