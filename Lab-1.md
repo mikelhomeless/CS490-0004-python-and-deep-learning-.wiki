@@ -1,8 +1,8 @@
 # Lab 1
 
-### Question 1 - https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/question%231.png
-### Question 2 - https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/question%231.png
-### Question 3 - https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/question%231.png
+### Question 1 - ![question 1](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/question%231.png)
+### Question 2 - ![question 2](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/question%232.png)
+### Question 3 - ![question 3](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/question%233.png)
 
 ### Question 4
 
