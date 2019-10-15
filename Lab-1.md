@@ -30,3 +30,8 @@ The top ten trigrams were found in the text
 And then the sentences containing these trigrams were located via sentence tokenization, and then 'in' statement. Some sentences show up multiple times as they contain multiple of the top trigrams
 ![](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/screenshots/question_5/Screen%20Shot%202019-10-14%20at%204.54.31%20PM.png)
 ### Question 8
+First we computed the r^2 and RMSE score of the data on a linear regression without eda.
+![](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/screenshots/question_8/Screen%20Shot%202019-10-14%20at%2010.43.04%20PM.png)
+Then we did some data analysis on the data set, we drop some columns with low correlation with the result
+![](https://github.com/mikelhomeless/CS490-0004-python-and-deep-learning-/blob/master/module-1/Lab%201/screenshots/question_8/Screen%20Shot%202019-10-14%20at%2010.43.11%20PM.png)
+dropping the data didn't result in any gains in performance or accuracy.
